@@ -1,0 +1,56 @@
+name: OneWayHomes
+version: '${version}'
+main: net.onewaycraft.oneWayHomes.OneWayHomes
+api-version: '1.21'
+description: A lightweight and configurable homes plugin
+authors: [OneWayCraft]
+
+libraries:
+  - com.zaxxer:HikariCP:5.1.0
+  - com.h2database:h2:2.2.224
+  - com.mysql:mysql-connector-j:8.3.0
+
+commands:
+  sethome:
+    description: Set a home at your current location
+    usage: /<command> <name>
+    permission: onewayhomes.command.sethome
+  home:
+    description: Teleport to a home
+    usage: /<command> [name]
+    permission: onewayhomes.command.home
+  delhome:
+    description: Delete a home
+    usage: /<command> <name>
+    permission: onewayhomes.command.delhome
+  homes:
+    description: List your homes
+    usage: /<command>
+    permission: onewayhomes.command.homes
+  owhreload:
+    description: Reload OneWayHomes configuration
+    usage: /<command>
+    permission: onewayhomes.admin.reload
+
+permissions:
+  onewayhomes.command.sethome:
+    description: Allows setting homes
+    default: true
+  onewayhomes.command.home:
+    description: Allows teleporting to homes
+    default: true
+  onewayhomes.command.delhome:
+    description: Allows deleting homes
+    default: true
+  onewayhomes.command.homes:
+    description: Allows listing homes
+    default: true
+  onewayhomes.admin.reload:
+    description: Allows reloading the plugin configuration
+    default: op
+  onewayhomes.bypass.warmup:
+    description: Bypass teleportation warmup
+    default: op
+  onewayhomes.bypass.cooldown:
+    description: Bypass teleportation cooldown
+    default: op

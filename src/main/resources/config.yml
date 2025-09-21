@@ -1,0 +1,49 @@
+# ============================================================
+# OneWayHomes Configuration
+# ============================================================
+
+# Database settings
+# Supported types: SQLITE, H2, MYSQL
+database:
+  type: SQLITE
+
+  # MySQL settings (only used when type is MYSQL)
+  mysql:
+    host: localhost
+    port: 3306
+    database: onewayhomes
+    username: root
+    password: ""
+    pool-size: 10
+
+# Group settings
+# Players are matched by permission: onewayhomes.group.<groupname>
+# If a player has multiple group permissions, the highest max-homes
+# and the lowest cooldown among all matched groups are used.
+# Use -1 for unlimited homes and 0 to disable cooldown.
+groups:
+  default:
+    max-homes: 3
+    cooldown: 5
+  vip:
+    max-homes: 10
+    cooldown: 3
+  staff:
+    max-homes: -1
+    cooldown: 0
+
+# Teleport settings
+teleport:
+  # Seconds before teleport completes. Set to 0 to disable warmup.
+  warmup: 3
+  # Cancel teleportation if the player moves during warmup
+  cancel-on-move: true
+  # Cancel teleportation if the player takes damage during warmup
+  cancel-on-damage: true
+
+# Effects played on teleportation
+# Leave the value empty ("") to disable a specific effect.
+effects:
+  sound: "ENTITY_ENDERMAN_TELEPORT"
+  particle: "PORTAL"
+  particle-count: 30

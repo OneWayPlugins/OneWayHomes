@@ -1,0 +1,31 @@
+# ============================================================
+# OneWayHomes Language File
+# ============================================================
+# Supports standard color codes with '&' (e.g. &a, &c, &f)
+# Supports hex colors with '&#RRGGBB' format
+# Placeholders: {name}, {count}, {max}, {time}
+
+prefix: "&b&lOneWayHomes &8» &7"
+
+home-set: "&aHome &f{name} &ahas been set!"
+home-deleted: "&cHome &f{name} &chas been deleted."
+home-teleported: "&aTeleported to home &f{name}&a!"
+home-not-found: "&cHome &f{name} &cwas not found."
+home-list-header: "&6Your homes &8(&f{count}&8/&f{max}&8)&6:"
+home-list-entry: " &8- &f{name}"
+home-list-empty: "&7You have no homes set."
+home-limit-reached: "&cYou have reached your home limit! &8(&f{count}&8/&f{max}&8)"
+home-already-exists: "&cA home named &f{name} &calready exists!"
+home-name-invalid: "&cInvalid home name! Use only letters, numbers and underscores."
+home-name-too-long: "&cHome name is too long! Max 32 characters."
+cooldown-active: "&cYou must wait &f{time}s &cbefore teleporting again."
+warmup-start: "&eTeleporting in &f{time}s&e... Don't move!"
+warmup-cancelled-move: "&cTeleportation cancelled! You moved."
+warmup-cancelled-damage: "&cTeleportation cancelled! You took damage."
+no-permission: "&cYou don't have permission to do this."
+player-only: "&cThis command can only be used by players."
+reload-success: "&aConfiguration reloaded successfully!"
+usage-sethome: "&cUsage: &f/sethome <name>"
+usage-home: "&cUsage: &f/home [name]"
+usage-delhome: "&cUsage: &f/delhome <name>"
+world-not-found: "&cThe world for home &f{name} &cno longer exists."
